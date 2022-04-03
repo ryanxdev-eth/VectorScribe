@@ -1,0 +1,14 @@
+# local caches
+logs/
+.DS_Store
+# temporary workflows
+tmp/
+.npmrc
+AGENTS.md
+# build artifacts
+dist/
+bundle.js
+node_modules/
+.env
+# personal notes
+secrets.local
